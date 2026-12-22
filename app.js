@@ -45,7 +45,7 @@
       $('res-main').textContent = '—';
       $('res-sub').textContent = 'Preencha comprimento, largura e espessura para calcular os materiais.';
       $('res-grid').innerHTML = '';
-      Kit.emitCalc({ mode: 'concreto', r: null });
+      Kit.show({ mode: 'concreto', r: null });
       return;
     }
 
@@ -67,7 +67,7 @@
       '<div class="res-tile"><span>Brita 1</span><strong>' + fmt(britaM3, 2) + ' m³ (' + fmt(britaLatas, 0) + ' latas 18 L)</strong></div>' +
       '<div class="res-tile"><span>Água estimada</span><strong>' + fmt(aguaL, 0) + ' litros</strong></div>';
 
-    Kit.emitCalc({
+    Kit.show({
       mode: 'concreto',
       r: { volLiq: volLiq, volTotal: volTotal, sacosExatos: sacosExatos, sacosCompra: sacosCompra, areiaM3: areiaM3, britaM3: britaM3, aguaL: aguaL }
     });
@@ -85,7 +85,7 @@
       $('res-main').textContent = '—';
       $('res-sub').textContent = 'Preencha a área em m² e a espessura em cm para calcular a argamassa.';
       $('res-grid').innerHTML = '';
-      Kit.emitCalc({ mode: 'argamassa', r: null });
+      Kit.show({ mode: 'argamassa', r: null });
       return;
     }
 
@@ -106,7 +106,7 @@
       '<div class="res-tile"><span>Areia</span><strong>' + fmt(areiaM3, 2) + ' m³ (' + fmt(areiaLatas, 0) + ' latas 18 L)</strong></div>' +
       '<div class="res-tile"><span>Volume líquido</span><strong>' + fmt(volLiq, 2) + ' m³</strong></div>';
 
-    Kit.emitCalc({
+    Kit.show({
       mode: 'argamassa',
       r: { volLiq: volLiq, volTotal: volTotal, sacosExatos: sacosExatos, sacosCompra: sacosCompra, calExatos: calExatos, calCompra: calCompra, areiaM3: areiaM3 }
     });

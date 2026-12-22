@@ -53,19 +53,15 @@
 <main id="conteudo" class="wrap">
   <section class="intro">
     <h1>Calculadora de Concreto e Argamassa</h1>
-    <p>Calcule sacos de cimento (50 kg), areia, brita, cal e água em m³ e latas de 18 L — grátis e direto no navegador.</p>
+    <p>Estime cimento, areia, brita, cal e água em m³ e latas de 18 L.</p>
   </section>
 
   <section class="bench" id="calculadora" aria-label="Calculadora de concreto e argamassa">
     <div class="bench-mode">
-      <ct-segmented id="modo" value="concreto" label="Tipo de cálculo">
-        <option value="concreto">Concreto (laje / piso)</option>
-        <option value="argamassa">Argamassa (reboco / contrapiso)</option>
+      <ct-segmented id="modo" raised value="concreto" label="Tipo de cálculo">
+        <option value="concreto">Concreto</option>
+        <option value="argamassa">Argamassa</option>
       </ct-segmented>
-      <div class="actions">
-        <ct-button id="btn-ex" variant="soft" size="sm">Carregar exemplo</ct-button>
-        <ct-button id="btn-limpar" variant="ghost" size="sm">Limpar</ct-button>
-      </div>
     </div>
 
     <div class="split">
@@ -102,9 +98,13 @@
             </ct-select>
           </div>
         </div>
+        <div class="actions">
+          <ct-button id="btn-ex" variant="primary" raised>Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
       </div>
 
-      <div class="out" aria-live="polite">
+      <div class="out" data-peek aria-live="polite">
         <div id="fig" class="fig" aria-hidden="true"></div>
         <p class="ans-big" id="res-main">—</p>
         <p class="ans-sub" id="res-sub">Preencha comprimento, largura e espessura para calcular os materiais.</p>
