@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Concreto e Argamassa (Cimento, Areia e Brita) | Concreto Claro</title>
-  <meta name="description" content="Calcule sacos de cimento, m³ e latas de areia, brita, cal e água para laje, piso, contrapiso e reboco nos traços 1:2:3, 1:2,5:3,5, 1:3:4 e argamassas.">
+  <title>Calculadora de Concreto e Argamassa | Concreto Claro</title>
+  <meta name="description" content="Estime volume e materiais de concreto ou argamassa com traços simplificados e folga editável. Não substitui projeto nem orientação técnica.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Calculadora de Concreto e Argamassa | Concreto Claro">
-  <meta property="og:description" content="Calcule cimento, areia, brita, cal e água para concreto e argamassa com folga editável. Grátis e sem cadastro.">
+  <meta property="og:description" content="Estime volume e materiais de concreto ou argamassa com traços simplificados e folga editável. Não substitui projeto nem orientação técnica.">
   <meta property="og:url" content="https://ferramentasonline.site/concreto/">
   <link rel="canonical" href="https://ferramentasonline.site/concreto/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/concreto/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/concreto/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/concreto/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Calculadora de Concreto e Argamassa (Cimento, Areia e Brita) — ferramenta online gratuita em ferramentasonline.site/concreto/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/concreto/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como calcular o volume de concreto para piso ou laje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para a forma retangular considerada, multiplique comprimento × largura × espessura. Informe a espessura em centímetros; o app divide por 100 para obter metros cúbicos e acrescenta a folga/perdas informada. Confira as medidas e a folga antes de usar a estimativa de compra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A calculadora define o traço estrutural ou substitui o projeto de engenharia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Os traços e consumos são coeficientes simplificados para estimativa de materiais; o app não dimensiona elementos nem verifica resistência, materiais ou condições da obra. Para lajes, vigas, pilares, fundações e qualquer uso estrutural, siga o projeto e a especificação de profissional habilitado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que os sacos de cimento aparecem arredondados para cima?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O app multiplica o volume com folga pelo coeficiente fixo de consumo do traço escolhido e arredonda o número de sacos de 50 kg para a próxima unidade inteira. Areia e brita são convertidas em latas de 18 L. São estimativas de planejamento; o rendimento real pode variar com materiais e execução."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -84,7 +116,7 @@
           </div>
           <div style="margin-top:16px">
             <ct-select id="c-traco" label="Traço do concreto" value="1:2:3">
-              <option value="1:2:3">1:2:3 — Estrutural (lajes, vigas, pilares)</option>
+              <option value="1:2:3">1:2:3 — Referência estimativa (consulte projeto)</option>
               <option value="1:2.5:3.5">1:2,5:3,5 — Pisos e calçadas</option>
               <option value="1:3:4">1:3:4 — Contrapiso e enchimento</option>
             </ct-select>
@@ -142,6 +174,14 @@
       </a>
     </div>
   </section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre cálculo de concreto e argamassa</h2>
+  <div class="kc-faq-list">
+    <details><summary>Como calcular o volume de concreto para piso ou laje?</summary><p>Para a forma retangular considerada, multiplique comprimento × largura × espessura. Informe a espessura em centímetros; o app divide por 100 para obter metros cúbicos e acrescenta a folga/perdas informada. Confira as medidas e a folga antes de usar a estimativa de compra.</p></details>
+    <details><summary>A calculadora define o traço estrutural ou substitui o projeto de engenharia?</summary><p>Não. Os traços e consumos são coeficientes simplificados para estimativa de materiais; o app não dimensiona elementos nem verifica resistência, materiais ou condições da obra. Para lajes, vigas, pilares, fundações e qualquer uso estrutural, siga o projeto e a especificação de profissional habilitado.</p></details>
+    <details><summary>Por que os sacos de cimento aparecem arredondados para cima?</summary><p>O app multiplica o volume com folga pelo coeficiente fixo de consumo do traço escolhido e arredonda o número de sacos de 50 kg para a próxima unidade inteira. Areia e brita são convertidas em latas de 18 L. São estimativas de planejamento; o rendimento real pode variar com materiais e execução.</p></details>
+  </div>
+</section>
 </main>
 
 <footer class="foot no-print"><div class="wrap">
